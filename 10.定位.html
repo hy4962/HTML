@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>定位</title>
+    <style>
+        .normal {
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            margin: 10px;
+        }
+        .相对定位 {
+            width: 100px;
+            height: 100px;
+            background-color: lightcoral;
+            position: relative;
+            top: 20px; /* 向下移动20px */
+            left: 20px; /* 向右移动20px */
+        }
+        .绝对定位 {
+            width: 100px;
+            height: 100px;
+            background-color: lightgreen;
+            position: absolute;
+            top: 50px; /* 从页面顶部开始50px */
+            left: 50px; /* 从页面左侧开始50px */
+        }
+        .固定定位 {
+            width: 100px;
+            height: 100px;
+            background-color: lightyellow;
+            position: fixed;
+            right: 10px; /* 从浏览器窗口右侧开始10px */
+        }
+
+    </style>
+
+
+
+
+
+</head>
+<body>
+    <h1>相对定位</h1>
+    <p>相对定位是指元素相对于其正常位置(标准文档流)进行定位。使用relative属性可以设置元素的相对位置。相对定位不会改变元素在文档流中的位置，但可以通过top、right、bottom和left属性来调整元素的位置。</p>
+    <p>例如：</p>
+
+    <div class="normal"></div>
+    <div class ="相对定位"></div>
+    <div class="normal"></div>
+
+    <hr>
+
+    <h2>绝对定位</h2>
+    <p>绝对定位是指元素相对于最近的已定位祖先元素进行定位。如果没有已定位的祖先元素，则相对于初始包含块（通常是文档的根元素）进行定位。使用absolute属性可以设置元素的绝对位置。绝对定位会将元素从文档流中移除，因此不会占据空间。</p>
+    <p>例如：</p>
+    <div class="normal"></div>
+    <div class="绝对定位"></div>
+    <div class="normal"></div>
+    
+    <hr>
+    <h2>固定定位</h2>
+    <p>固定定位是指元素相对于浏览器窗口进行定位。使用fixed属性可以设置元素的固定位置。固定定位会将元素从文档流中移除，并且元素的位置不会随页面滚动而改变。</p>
+    <p>例如：</p>
+    <div class="normal"></div>
+    <div class="固定定位"></div>
+    <div class="normal"></div>
+
+</body>
+</html>

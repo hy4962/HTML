@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浮动</title>
+    <style>
+        .father {
+            width: 400px;
+            height: 200px;
+            background-color: lightgray;
+            overflow: hidden;/*https://www.runoob.com/cssref/pr-pos-overflow.html
+            overflow属性，定义元素内容溢出时的处理方式，常见值有visible、hidden、scroll、auto等*/
+        }
+
+        .left {
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            float: left;/*float属性，定义元素的浮动方式，常见值有left、right、none等*/
+        }
+
+        .right {
+            width: 100px;
+            height: 100px;
+            background-color: lightcoral;
+            float: right;/*float属性，定义元素的浮动方式，常见值有left、right、none等*/
+        }
+
+
+
+    </style>
+
+</head>
+<body>
+    <div class="father">
+        <div class="left"></div>
+        <div class="left"></div>
+        <div class="left"></div>
+        <div class="left"></div>
+        <div class="left"></div>
+        <div class="left"></div>
+
+        <div class="right"></div>
+        <div class="right"></div>
+        <div class="right"></div>
+        <div class="right"></div>
+        <div class="right"></div>
+        <div class="right"></div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS导入方式</title>
+
+<!--CSS三种导入方式
+    1.内联样式 
+    2.内部样式表
+    3.外部样式表,就是外部的CSS文件，通过link标签引入
+    优先级：内联样式 > 内部样式表 > 外部样式表 
+    -->
+
+    <!-- 内部样式表：在head标签中使用style标签定义CSS样式 -->
+    <style>
+        /* CSS注释：这是一个CSS注释 */
+        /* CSS选择器：元素选择器，类选择器，ID选择器，属性选择器，伪类选择器等 */
+        /* CSS属性：color, font-size, background-color, margin, padding, border等 */
+
+        p {
+            color: red; /* 设置文本颜色为红色 */
+            font-size: 20px; /* 设置字体大小为20像素 */
+        }
+
+        h2 {
+            color: green; /* 设置文本颜色为绿色 */
+            font-size: 30px; /* 设置字体大小为30像素 */
+        }
+
+        
+
+
+    </style>
+
+
+    <!-- 外部样式表：通过link标签引入外部的CSS文件 -->
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <p>这是一个段落文本，使用了CSS样式。</p>
+    <h1 style="color: blue;">这是一个标题，使用了内联样式。</h1>
+    <h2>这是一个标题，使用了内联样式。</h2>
+    <h3>这是一个标题，使用了外部样式。</h3>
+
+
+    <p class="highlight">这是一个段落文本，使用了类选择器的CSS样式。</p>
+    <p id="unique">这是一个段落文本，使用了ID选择器的CSS样式。</p>
+    <p data-type="example">这是一个段落文本，使用了属性选择器的CSS样式。</p>
+    <p>这是一个段落文本，使用了伪类选择器的CSS样式。</p>
+</body>
+</html>

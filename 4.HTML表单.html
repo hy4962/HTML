@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML表单</title>
+</head>
+
+
+
+    <!-- form用于创建表单，input用于创建输入框,type属性决定输入框的类型,placeholder属性提供提示信息 -->
+    <!-- action属性指定表单提交的URL，method属性指定提交方式，常用的有get和post -->
+    <form action="submit.html" method="post">
+         <!-- label标签的for属性与input标签的id属性相匹配，用于关联标签和输入框 -->
+        <label for="username">用户名：</label>
+        <input type="text" id="username" value="请输入文本"><br><br>
+        <label for="password">密码：</label>
+        <input type="password" id="password" placeholder="请输入密码"><br><br>
+        <label for="gender">性别：</label>
+        <!--name属性用于将单选按钮分组，同名就是一组，组内只能单选-->
+        <input type="radio" name="gender" id="male" value="男">
+        <label for="male">男</label>
+        <input type="radio" name="gender" id="female" value="女">
+        <label for="female">女</label>
+        <br><br>
+        <label for="hobby">爱好：</label>
+        <!--name属性用于将复选框分组，同名就是一组，组内可以多选-->
+        <input type="checkbox" name="hobby" id="basketball" value="篮球">
+        <label for="basketball">篮球</label>
+        <input type="checkbox" name="hobby" id="football" value="足球">
+        <label for="football">足球</label>
+
+          <!-- submit按钮用于提交表单，reset按钮用于重置表单,提交到form标签里面的action属性对应的URL -->
+        <input type="submit" value="提交">
+        <input type="reset" value="重置">
+    </form>
+<hr>
+
+    
+</body>
+</html>

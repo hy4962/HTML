@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS选择器</title>
+
+    <style>
+    /* CSS选择器：元素选择器，类选择器，ID选择器，属性选择器，伪类选择器等 */
+    /* CSS属性：color, font-size, background-color, margin, padding, border等 */
+    
+    h1 {
+        color: blue; /* 设置文本颜色为蓝色 */
+        font-size: 36px; /* 设置字体大小为36像素 */
+    }
+    /* 类选择器：通过元素的class属性来选择元素，使用.符号。例如： */
+    .test {
+        color: orange; /* 设置文本颜色为橙色 */
+        font-size: 24px; /* 设置字体大小为24像素 */
+    } 
+    /* id选择器：通过元素的id属性来选择元素，使用#符号。例如： */
+    #neirong {
+        color: gray; /* 设置文本颜色为灰色 */
+        font-size: 18px; /* 设置字体大小为18像素 */
+    }
+
+    /* 通配选择器：选择所有元素 */
+    * {
+        margin: 0; /* 设置所有元素的外边距为0 */
+        padding: 0; /* 设置所有元素的内边距为0 */
+        font-family: Arial, sans-serif; /* 设置所有元素的字体为Arial，备用字体为sans-serif */
+    }
+
+    /* 子类选择器：选择某个元素内部的所有指定元素。例如： */
+    .father > .son {
+        color: green; /* 设置文本颜色为绿色 */
+        font-size: 20px; /* 设置字体大小为20像素 */
+    }
+
+    /* 后代选择器：选择某个元素内部的所有指定元素。例如： */
+    .father p {
+        color: red; /* 设置文本颜色为红色 */
+        font-size: 22px; /* 设置字体大小为22像素 */
+    }
+
+    /* 兄弟(相邻)选择器：选择某个元素后面紧邻的兄弟元素。例如： */
+    h3 + p {
+        color: brown; /* 设置文本颜色为棕色 */
+        font-size: 16px; /* 设置字体大小为16像素 */
+    }
+
+
+    /* 伪类选择器：选择元素的特定状态。例如： */
+    h4:hover {
+        color: pink; /* 设置文本颜色为粉色 */
+    }
+
+    </style>
+</head>
+
+
+
+
+<body>
+    <h1>Learn</h1>
+    <h2 class="test">Test</h2>
+    <p id="neirong">这是一个段落文本，使用ID选择器的CSS样式。</p>
+
+
+
+    <div class="father">
+        <p class="son">这是一个段落文本，使用子类选择器的CSS样式。</p>
+        <div>
+          <p class="desc">这是一个段落文本，使用了后代选择器的CSS样式。</p>
+        </div>
+    </div>
+
+    <p>这是一个段落文本，使用了1兄弟(相邻)选择器的CSS样式。</p>
+    <h3>这是一个标题文本，使用了2兄弟(相邻)选择器的CSS样式。</h3>
+    <p>这是一个段落文本，使用了3兄弟(相邻)选择器的CSS样式。</p>
+
+    <h4>这是一个标题文本，使用了伪类选择器的CSS样式。</h4>
+
+
+</body>
+</html>

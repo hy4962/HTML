@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REM移动端</title>
+
+    <script>
+        // 通过 JavaScript 动态设置根元素的 font-size 值
+        function setRootFontSize() {
+            var html = document.documentElement;
+            var width = html.clientWidth; // 获取视口宽度
+            var fontSize = width / 10; // 将视口宽度除以10，得到1rem的值
+            html.style.fontSize = fontSize + 'px'; // 设置根元素的 font-size
+        }
+
+        // 在页面加载时和窗口大小改变时调用函数
+        window.addEventListener('load', setRootFontSize);
+        window.addEventListener('resize', setRootFontSize);
+
+    </script>
+
+    <style>
+        html{
+            font-size: 16px;/*设置根元素的字体大小*/
+        }
+        .box-px{
+            width: 200px;
+            height: 200px;
+            background-color: red;
+        }
+        .box-rem{
+            width: 5rem;/*1rem 就等于当前 <html> 根元素的 font-size 值*/
+            height: 5rem;
+            background-color: blue;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="box-px"></div>
+    <div class="box-rem"></div>
+    
+</body>
+</html>

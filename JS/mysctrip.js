@@ -1,0 +1,1 @@
+console.log("Hello, World! 这是外联样式。");

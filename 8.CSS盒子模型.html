@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS盒子模型</title>
+    <style>
+        .demo {
+            display: inline-block;/*display属性，定义元素的显示类型，常见值有block、inline、inline-block等*/
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;/*背景颜色，元素的背景色，可以设置为颜色值、图片或渐变等*/
+            margin: 150px;/*外边距，元素与元素之间的距离*/
+            padding: 10px;/*内边距，元素内容与元素边框之间的距离*/
+            border: 2px solid blue;/*边框，元素的边界线，可以设置宽度、样式和颜色*/
+        }
+
+        .demoborder {
+            /* border-width属性的值采用顺时针顺序 */
+            border-width: 4px 10px 15px 20px;/*border-width属性，定义边框的宽度，可以设置为具体数值或使用thin、medium、thick等预设值*/
+            border-style: solid dashed dotted double;/*border-style属性，定义边框的样式，常见值有solid、dashed、dotted等*/
+            border-color: green;/*border-color属性，定义边框的颜色，可以设置为颜色值或使用transparent表示透明*/
+            
+            /* 不仅仅border是复合属性，除了他本身，还有border-left、border-right、border-top、border-bottom,margin,padding也是, */
+            
+            
+            width: 200px;
+            height: 100px;
+        
+            margin-left: 100px;/*margin-left属性，定义元素左侧的外边距*/
+            /* 为什么本盒子margin-top是0,但是还是与上个元素隔开了呢，因为上个盒子的margin是150px */
+            margin-top: 0px;/*margin-top属性，定义元素顶部的外边距*/
+            padding-left: 100px;/*padding-left属性，定义元素内容与元素左侧边框之间的距离*/
+        }
+    </style>
+</head>
+<body>
+    <div class="demo">这是一个盒子</div>
+    <div class="demoborder">这是测试边框，有点像方法重载，使用顺时针顺序</div>
+</body>
+</html>

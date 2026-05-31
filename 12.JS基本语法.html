@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS基本语法</title>
+</head>
+<body>
+    <h1>JS基本语法</h1>
+    <p>JavaScript是一种动态的、弱类型的编程语言，具有以下基本语法规则：</p>
+
+    <h2>1. 变量声明</h2>
+    <p>使用var、let或const关键字来声明变量。例如：</p>
+    <script>
+        var name = "Alice"; // 使用var声明变量
+        let age = 30; // 使用let声明变量
+        const PI = 3.14; // 使用const声明常量
+        console.log(name, age, PI);
+
+
+        if (age > 18) {
+            let message = "你是成年人"; // 使用let声明块级作用域变量
+            console.log(message);
+        }else if(age < 18){
+            let message = "你是未成年人"; // 使用let声明块级作用域变量
+            console.log(message);}
+
+         let time = 14; // 使用let声明变量
+         if(time < 12){
+         let greeting = "早上好"; // 使用let声明块级作用域变量
+         alert(greeting);}
+        else if(time < 18){
+        let greeting = "下午好"; // 使用let声明块级作用域变量
+        alert(greeting);}
+        else{
+         let greeting = "晚上好"; // 使用let声明块级作用域变量
+         alert(greeting);}
+    </script> 
+
+
+<script>
+    // 2. 数据类型
+    // JavaScript有以下基本数据类型：
+    // - Number: 数字类型，例如：42、3.14
+    // - String: 字符串类型，例如："Hello, World!"
+    // - Boolean: 布尔类型，只有两个值：true和false
+    // - Null: 空值，表示没有任何对象
+    // - Undefined: 未定义，表示变量未赋值
+    // - Symbol: 符号类型，表示唯一的标识符
+
+    let num = 42; // Number类型
+    let str = "Hello, World!"; // String类型
+    let bool = true; // Boolean类型
+    let empty = null; // Null类型
+    let undef; // Undefined类型
+    let sym = Symbol("unique"); // Symbol类型
+
+    console.log(num, str, bool, empty, undef, sym,name,"上一个script中的变量name仍然可用，因为它是全局变量");
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS事件</title>
+</head>
+<body>
+    <button onclick="handleClick()">点击我</button>
+    <input type="text" id="myInput" placeholder="输入一些内容" oninput="handleInput()" value="默认值" onfocus="handleFocus()" onblur="console.log('输入框失去焦点')">
+    <script>
+        function handleClick() {
+            alert("按钮被点击了！");
+        }
+
+        function handleInput() {
+            const input = document.getElementById("myInput").value;
+            console.log("输入的内容是：" + input);
+        }
+
+        function handleFocus() {
+            console.log("输入框获得焦点");
+        }
+
+
+    </script>
+    
+</body>
+</html>
